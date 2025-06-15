@@ -1,0 +1,34 @@
+{
+  "private": true,
+  "name": "grpc-capture",
+  "version": "1.0.0",
+  "description": "",
+  "license": "",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --import @swc-node/register/esm-register src/app.ts",
+    "build": "swc src -d dist",
+    "start:prod": "node dist/app.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "oxlint src tests"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4",
+    "@grpc/proto-loader": "^0.7.15"
+  },
+  "devDependencies": {
+    "@swc-node/register": "^1.10.10",
+    "@swc/cli": "^0.7.7",
+    "@swc/core": "^1.12.1",
+    "@swc/jest": "^0.2.38",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^24.0.1",
+    "jest": "^30.0.0",
+    "oxlint": "^1.1.0",
+    "typescript": "^5.8.3"
+  }
+}

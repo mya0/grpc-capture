@@ -1,0 +1,5 @@
+protos/*
+!protos/.gitkeep
+.env
+coverage/
+dist/
