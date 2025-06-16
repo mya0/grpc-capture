@@ -9,7 +9,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node --import @swc-node/register/esm-register src/app.ts",
-    "build": "swc src -d dist",
+    "build": "swc src -d dist --strip-leading-paths",
     "start:prod": "node dist/app.js",
     "test": "jest",
     "test:watch": "jest --watch",
